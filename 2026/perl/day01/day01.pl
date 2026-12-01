@@ -20,9 +20,8 @@ sub process{
 sub solve{
   my %h;
   $h{$_}++ foreach @arr;
-  my @descending = sort{$h{$b} <=> $h{$a}} keys %h;
-  my @ascending = sort{$h{$a} <=> $h{$b}} keys %h;
-  (product(@descending[0..2]),product(@ascending[0..2]))
+  my @sorted = sort{$h{$a} <=> $h{$b}} keys %h;
+  (product(@sorted[-3..-1]),product(@sorted[0..2]))
 }
 
 process($ARGV[0]);
