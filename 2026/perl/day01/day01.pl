@@ -27,6 +27,6 @@ sub solve{
 
 process($ARGV[0]);
 my ($part1,$part2) = solve;
-printf "Part1: $part1\n"; # 64195560
-printf "Part2: $part2\n"; # 294123312
+print "Part1: $part1\n"; # 64195560
+print "Part2: $part2\n"; # 294123312
 
